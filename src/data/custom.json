@@ -1,0 +1,116 @@
+[
+  {
+    "id": "new-spirograph",
+    "title": "Spirograph",
+    "category": "Geometry",
+    "description": "Click to clear the ink and restart the rolling circles.",
+    "technologies": [
+      "p5.js"
+    ],
+    "origin": "experiment",
+    "sourcePath": "",
+    "archivePath": "",
+    "entryFiles": [
+      "sketch.js"
+    ],
+    "status": "legacy",
+    "legacyUrl": "/art/new-spirograph/index.html",
+    "sourceUrl": "/art/new-spirograph/source.txt",
+    "featured": false
+  },
+  {
+    "id": "new-rounded",
+    "title": "Rounded",
+    "category": "Geometry",
+    "description": "Move the pointer to pull a stack of nested rectangles.",
+    "technologies": [
+      "p5.js"
+    ],
+    "origin": "experiment",
+    "sourcePath": "",
+    "archivePath": "",
+    "entryFiles": [
+      "sketch.js"
+    ],
+    "status": "legacy",
+    "legacyUrl": "/art/new-rounded/index.html",
+    "sourceUrl": "/art/new-rounded/source.txt",
+    "featured": false
+  },
+  {
+    "id": "new-mountain",
+    "title": "Mountain",
+    "category": "Nature",
+    "description": "Click to regenerate the layered landscape.",
+    "technologies": [
+      "p5.js"
+    ],
+    "origin": "experiment",
+    "sourcePath": "",
+    "archivePath": "",
+    "entryFiles": [
+      "sketch.js"
+    ],
+    "status": "legacy",
+    "legacyUrl": "/art/new-mountain/index.html",
+    "sourceUrl": "/art/new-mountain/source.txt",
+    "featured": false
+  },
+  {
+    "id": "new-helix",
+    "title": "Helix",
+    "category": "Studies",
+    "description": "Watch two waves turn around a common axis.",
+    "technologies": [
+      "p5.js"
+    ],
+    "origin": "experiment",
+    "sourcePath": "",
+    "archivePath": "",
+    "entryFiles": [
+      "sketch.js"
+    ],
+    "status": "legacy",
+    "legacyUrl": "/art/new-helix/index.html",
+    "sourceUrl": "/art/new-helix/source.txt",
+    "featured": false
+  },
+  {
+    "id": "new-particles",
+    "title": "Particles",
+    "category": "Particles",
+    "description": "Move the pointer through a field of spring-loaded particles.",
+    "technologies": [
+      "p5.js"
+    ],
+    "origin": "experiment",
+    "sourcePath": "",
+    "archivePath": "",
+    "entryFiles": [
+      "sketch.js"
+    ],
+    "status": "legacy",
+    "legacyUrl": "/art/new-particles/index.html",
+    "sourceUrl": "/art/new-particles/source.txt",
+    "featured": false
+  },
+  {
+    "id": "new-loxodrome",
+    "title": "Loxodrome",
+    "category": "Geometry",
+    "description": "Follow a constant-bearing curve around a sphere.",
+    "technologies": [
+      "p5.js"
+    ],
+    "origin": "experiment",
+    "sourcePath": "",
+    "archivePath": "",
+    "entryFiles": [
+      "sketch.js"
+    ],
+    "status": "legacy",
+    "legacyUrl": "/art/new-loxodrome/index.html",
+    "sourceUrl": "/art/new-loxodrome/source.txt",
+    "featured": false
+  }
+]

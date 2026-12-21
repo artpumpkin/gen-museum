@@ -1,0 +1,26 @@
+{
+  "new-spirograph": {
+    "live": "Click to clear the ink and restart the rolling circles.",
+    "sourceOnly": "Click to clear the ink and restart the rolling circles."
+  },
+  "new-rounded": {
+    "live": "Move the pointer to pull a stack of nested rectangles.",
+    "sourceOnly": "Move the pointer to pull a stack of nested rectangles."
+  },
+  "new-mountain": {
+    "live": "Click to regenerate the layered landscape.",
+    "sourceOnly": "Click to regenerate the layered landscape."
+  },
+  "new-helix": {
+    "live": "Watch two waves turn around a common axis.",
+    "sourceOnly": "Watch two waves turn around a common axis."
+  },
+  "new-particles": {
+    "live": "Move the pointer through a field of spring-loaded particles.",
+    "sourceOnly": "Move the pointer through a field of spring-loaded particles."
+  },
+  "new-loxodrome": {
+    "live": "Follow a constant-bearing curve around a sphere.",
+    "sourceOnly": "Follow a constant-bearing curve around a sphere."
+  }
+}

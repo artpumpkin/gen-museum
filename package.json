@@ -1,0 +1,37 @@
+{
+  "name": "gen-museum",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "add:art": "node scripts/add-art.mjs",
+    "predev": "node scripts/runtime.mjs",
+    "prebuild": "node scripts/runtime.mjs",
+    "test": "node scripts/check-gallery.mjs",
+    "previews": "node scripts/check-gallery.mjs --capture"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "p5": "1.11.11",
+    "prismjs": "1.30.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "three": "^0.180.0",
+    "tweakpane": "4.0.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.1",
+    "@tweakpane/core": "2.0.5",
+    "@types/prismjs": "1.26.6",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.3",
+    "vite": "^6.0.5"
+  },
+  "license": "MIT"
+}
