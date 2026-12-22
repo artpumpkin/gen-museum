@@ -1,4 +1,4 @@
-# GEN — A living museum of code
+# GEN · A living museum of code
 
 A zoomable canvas gallery for creative coding. Browse still previews, open a sketch, then inspect and edit its source in the browser. Closing the player releases the running sketch. Edits stay in the current session.
 
